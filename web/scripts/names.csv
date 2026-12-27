@@ -6,7 +6,7 @@ id,th,en,road_th,road_en
 36,แยกรัชดา-ราชพฤกษ์,Ratchada-Ratchaphruek Intersection,,
 68,ถนนวรจักร หน้าธนาคารกรุงเทพ,Worachak Rd at Bangkok Bank,,
 70,ถนนสามเสน หน้าธนาคารแห่งประเทศไทย,Sam Sen Rd at the Bank of Thailand,,
-75,แยกรัชดา-นราธิวาส,Ratchada-Naradhiwas Intersection,ถนนรัชดาภิเษก,Ratchadaphisek Road
+75,แยกรัชดา-นราธิวาส,Ratchada-Naradhiwas Intersection,ถนนนราธิวาสราชนครินทร์,Naradhiwas Rajanagarindra Road
 82,ถนนราชปรารภ ใกล้ซอย 3,Ratchaprarop Rd near Soi 3,,
 88,แยกจันทน์-สาธุประดิษฐ์,Chan-Sathu Pradit Intersection,,
 112,แยกเทียมร่วมมิตร ฝั่งไปห้วยขวาง,Thiam Ruam Mit Intersection towards Huai Khwang,,
@@ -31,7 +31,7 @@ id,th,en,road_th,road_en
 177,สวนจตุจักร ไปลาดพร้าว,Chatuchak Park towards Lat Phrao,,
 178,พญาไท 2 ไปอนุสาวรีย์ชัยฯ,Phyathai 2 Hospital towards Victory Monument,,
 179,พญาไท 2 ไปสะพานควาย,Phyathai 2 Hospital towards Saphan Khwai,,
-186,ทางขึ้นสะพานพระราม 3,Rama III Bridge approach,สะพานพระราม 3,Rama III Bridge
+186,ทางขึ้นสะพานพระราม 3,Rama III Bridge approach,ถนนรัชดาภิเษก,Ratchadaphisek Road
 188,ถนนพระรามที่ 3 ใกล้ซอย 68,Rama III Rd near Soi 68,,
 194,ถนนสาทรใต้ ใกล้ซอยคอนแวนต์,South Sathon Rd near Convent Rd,,
 196,ถนนนราธิวาสฯ หน้าแม็คโคร,Naradhiwas Rd at Makro,,
@@ -59,7 +59,7 @@ id,th,en,road_th,road_en
 411,ถนนพระอาทิตย์ จุดที่ 1,Phra Athit Rd (view 1),,
 412,ถนนพระอาทิตย์ จุดที่ 2,Phra Athit Rd (view 2),,
 413,ถนนตะนาว,Tanao Rd,,
-414,ใต้สะพานพุทธ,Under Memorial Bridge,สะพานพระพุทธยอดฟ้า,Memorial Bridge
+414,ใต้สะพานพุทธ,Under Memorial Bridge,,
 432,แยกสามย่าน,Sam Yan Intersection,,
 500,แยกมิตรสัมพันธ์,Mit Samphan Intersection,,
 529,พุทธมณฑลสาย 2 ขาเข้า,Phutthamonthon Sai 2 inbound,ถนนพุทธมณฑลสาย 2,Phutthamonthon Sai 2 Road
@@ -90,7 +90,7 @@ id,th,en,road_th,road_en
 1103,แยกรัชดา-ราชพฤกษ์ จากท่าพระ,Ratchada-Ratchaphruek Intersection from Tha Phra,,
 1112,แยกสุทธิสาร ถนนวิภาวดีรังสิต,Sutthisan Intersection (Vibhavadi Rangsit Rd),ถนนวิภาวดีรังสิต,Vibhavadi Rangsit Road
 1132,หน้าวัดสุวรรณ จากเจริญนครใต้,Wat Suwan from Charoen Nakhon Tai,,
-1188,พุทธมณฑลสาย 2,Phutthamonthon Sai 2,ถนนพุทธมณฑลสาย 2,Phutthamonthon Sai 2 Road
+1188,พุทธมณฑลสาย 2,Phutthamonthon Sai 2,,
 1195,แยกบุคคโล ถนนมไหสวรรย์,Bukkhalo Intersection (Mahai Sawan Rd),ถนนมไหสวรรย์,Mahai Sawan Road
 1361,ถนนสามเสน จากบางขุนพรหม,Sam Sen Rd from Bang Khun Phrom,,
 1362,แยกสามเสน,Sam Sen Intersection,,
