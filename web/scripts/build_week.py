@@ -19,6 +19,11 @@ DAYS = [f"2026-08-{d}" for d in range(25, 32)]
 ROOT = Path(__file__).resolve().parents[2]
 TILE = (176, 144)
 
+# Cameras checked by hand that should show no road. 414 looks at the street
+# under Memorial Bridge, and the name and coordinates of 1188 disagree. An
+# empty road in names.csv alone would fall back to the nearest mapped road.
+NO_ROAD = {414, 1188}
+
 
 def frames():
     import pandas as pd
@@ -105,7 +110,7 @@ def numbers():
             "rain": [[round(float(rain.get((d, h), 0)), 1) for h in HOURS] for d in DAYS],
             "sent": int(len(own)), "stuck": int(own["stuck"].sum()), "failed": int((~own["usable"] & ~own["stuck"]).sum()),
             "area": [[round(x, 3), round(y, 3)] for x, y in area],
-            "road": [override["road_th"], override["road_en"], None] if has_override else None if not named else [near["road_name"], near["road_name_en"], int(near["road_lanes"]) if pd.notna(near["road_lanes"]) else None],
+            "road": [override["road_th"], override["road_en"], None] if has_override else None if camera in NO_ROAD or not named else [near["road_name"], near["road_name_en"], int(near["road_lanes"]) if pd.notna(near["road_lanes"]) else None],
             "reports": None if near is None else [int(near[f"traffy_week_{k}_500m"]) for k in ("traffic", "flood", "road")],
         }
     return {"days": DAYS, "tested": tested, "unusual": odd, "cameras": cameras}
